@@ -20,7 +20,7 @@ public class Actividad9 {
 		    
 		    try(ObjectInputStream ois = new ObjectInputStream(new FileInputStream(archivo))){
 		    	
-		    	
+		    	fin = false;
 		    	try {
 		    		while(!fin) {
 		    			Tren trenLeido = (Tren) ois.readObject();
